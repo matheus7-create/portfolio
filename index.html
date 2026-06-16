@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matheus Nascimento // Portfólio 2026</title>
+  <meta name="description" content="Portfólio de Matheus Nascimento — designer gráfico, social media, fotógrafo e produtor audiovisual." />
+  <meta property="og:title" content="Matheus Nascimento // Portfólio 2026" />
+  <meta property="og:description" content="Identidade visual, social media, fotografia e vídeo." />
+  <meta name="theme-color" content="#7b351d" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&family=VT323&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --cream:#f3dfc7;
+      --cream-2:#ffe9d2;
+      --coffee:#783419;
+      --coffee-2:#9d5431;
+      --ink:#23170f;
+      --muted:#7f6757;
+      --line:rgba(120,52,25,.28);
+      --white:#fff7ed;
+      --green:#41633b;
+      --blue:#2d728f;
+      --orange:#ff7a00;
+      --shadow: 0 24px 70px rgba(80, 38, 19, .18);
+      --radius: 28px;
+      --max: 1180px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      background:var(--cream);
+      color:var(--ink);
+      font-family:'Space Grotesk',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+      overflow-x:hidden;
+    }
+    body::before{
+      content:"";
+      position:fixed; inset:0;
+      pointer-events:none;
+      opacity:.13;
+      z-index:999;
+      background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
+      mix-blend-mode:multiply;
+    }
+    ::selection{background:var(--coffee); color:var(--cream)}
+
+    a{color:inherit; text-decoration:none}
+    img{max-width:100%; display:block}
+    button{font:inherit}
+
+    .wrap{width:min(var(--max), calc(100% - 40px)); margin-inline:auto}
+    .section{padding:110px 0}
+    .eyebrow{
+      font-family:'VT323',monospace;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      font-size:24px;
+      color:var(--coffee-2);
+    }
+    .title-condensed{
+      font-family:'Bebas Neue',Impact,sans-serif;
+      letter-spacing:.015em;
+      line-height:.88;
+      text-transform:uppercase;
+    }
+    .display-title{
+      font-family:'Anton',Impact,sans-serif;
+      text-transform:uppercase;
+      letter-spacing:-.075em;
+      line-height:.78;
+      color:var(--coffee);
+    }
+
+    /* NAV */
+    .nav{
+      position:fixed;
+      top:18px; left:50%; transform:translateX(-50%);
+      width:min(var(--max), calc(100% - 28px));
+      z-index:100;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:18px;
+      padding:10px 12px 10px 18px;
+      border:1px solid rgba(120,52,25,.18);
+      background:rgba(243,223,199,.72);
+      backdrop-filter: blur(20px);
+      border-radius:999px;
+      box-shadow:0 14px 40px rgba(78,34,16,.11);
+    }
+    .brand{
+      display:flex; align-items:center; gap:10px;
+      min-width:max-content;
+      font-weight:800;
+      text-transform:uppercase;
+      letter-spacing:.03em;
+      color:var(--coffee);
+    }
+    .brand-mark{
+      width:30px; height:30px; border-radius:50%;
+      border:2px solid var(--coffee);
+      display:grid; place-items:center;
+      font-family:'VT323'; font-size:22px;
+      line-height:1;
+    }
+    .nav-links{display:flex; align-items:center; gap:6px; flex-wrap:wrap; justify-content:flex-end}
+    .nav-links a{
+      padding:10px 14px;
+      border-radius:999px;
+      color:rgba(35,23,15,.78);
+      font-size:13px;
+      font-weight:700;
+      text-transform:uppercase;
+      letter-spacing:.04em;
+      transition:.25s ease;
+    }
+    .nav-links a:hover{background:var(--coffee); color:var(--cream)}
+
+    /* HERO */
+    .hero{
+      min-height:100svh;
+      position:relative;
+      display:grid;
+      place-items:center;
+      padding:112px 0 72px;
+      isolation:isolate;
+    }
+    .hero-grid{
+      width:min(1240px, calc(100% - 40px));
+      display:grid;
+      grid-template-columns:1fr;
+      align-items:center;
+      gap:28px;
+    }
+    .name-top{
+      text-align:center;
+      color:var(--coffee-2);
+      font-size:clamp(28px, 4vw, 44px);
+      font-weight:500;
+      letter-spacing:-.03em;
+      margin-bottom:14px;
+    }
+    .name-top::after{
+      content:"";
+      width:76px; height:8px;
+      border-radius:999px;
+      background:var(--coffee-2);
+      display:block;
+      margin:12px auto 0;
+    }
+    .hero-main{
+      display:grid;
+      grid-template-columns: 260px 1fr;
+      gap:28px;
+      align-items:center;
+    }
+    .hero-character{
+      position:relative;
+      min-height:420px;
+      display:flex;
+      align-items:end;
+      justify-content:center;
+      z-index:3;
+    }
+    .sleep-z{
+      position:absolute;
+      top:48px;
+      right:28px;
+      color:#1c7a8d;
+      font-family:'VT323';
+      font-size:70px;
+      line-height:.72;
+      transform:rotate(12deg);
+      text-shadow:2px 2px rgba(120,52,25,.18);
+    }
+    .character-card{
+      width:215px;
+      height:332px;
+      position:relative;
+      transform:rotate(-2deg);
+      filter:drop-shadow(0 22px 22px rgba(71,35,18,.18));
+    }
+    .head{
+      position:absolute; top:0; left:50%; transform:translateX(-50%);
+      width:115px; height:108px; border-radius:46% 46% 42% 42%;
+      background:#b86738;
+      border:4px solid rgba(62,27,14,.25);
+      z-index:5;
+      overflow:hidden;
+    }
+    .hair{
+      position:absolute; top:-16px; left:-8px; right:-8px; height:54px;
+      background:radial-gradient(circle at 12px 28px,#1b1410 0 18px,transparent 19px),
+                 radial-gradient(circle at 43px 19px,#1b1410 0 22px,transparent 23px),
+                 radial-gradient(circle at 78px 20px,#1b1410 0 26px,transparent 27px),
+                 radial-gradient(circle at 106px 31px,#1b1410 0 17px,transparent 18px),
+                 #1b1410;
+    }
+    .eye{position:absolute; top:60px; width:24px; height:5px; background:#1e120d; border-radius:99px; transform:rotate(10deg)}
+    .eye.left{left:25px}.eye.right{right:25px; transform:rotate(-10deg)}
+    .nose{position:absolute; top:70px; left:52px; width:14px; height:22px; border-right:3px solid rgba(54,21,12,.35); border-bottom:3px solid rgba(54,21,12,.35); border-radius:0 0 12px 0}
+    .mouth{position:absolute; top:92px; left:42px; width:35px; height:5px; border-radius:10px; background:#1e120d; transform:rotate(9deg)}
+    .neck{position:absolute; top:102px; left:86px; width:42px; height:46px; background:#a75b32; z-index:2; border-radius:0 0 18px 18px}
+    .body{
+      position:absolute; top:118px; left:50%; transform:translateX(-50%);
+      width:150px; height:128px; border-radius:20px 20px 42px 42px;
+      background:#783419;
+      border:4px solid rgba(255,232,208,.72);
+      z-index:3;
+    }
+    .body::after{content:"Coffee School"; position:absolute; top:48px; left:18px; color:#f3dfc7; font-size:18px; font-family:'Bebas Neue'; letter-spacing:.02em; transform:rotate(-7deg)}
+    .strap{position:absolute; top:104px; left:46px; width:18px; height:180px; background:#4c5c2b; transform:rotate(38deg); z-index:6; border-radius:999px}
+    .arm{position:absolute; top:134px; width:34px; height:128px; background:#b86738; border-radius:18px; z-index:1}
+    .arm.left{left:20px; transform:rotate(7deg)} .arm.right{right:20px; transform:rotate(-4deg)}
+    .pants{position:absolute; top:232px; left:50%; transform:translateX(-50%); width:140px; height:95px; z-index:2}
+    .leg{position:absolute; top:0; width:58px; height:96px; background:#4f9aa1; border-radius:12px 12px 20px 20px; border:3px solid rgba(45,114,143,.25)}
+    .leg.left{left:5px; transform:rotate(4deg)} .leg.right{right:5px; transform:rotate(-4deg)}
+    .leg::after{content:"☆"; position:absolute; bottom:12px; left:13px; font-size:32px; color:#f3dfc7; opacity:.65}
+    .shoe{position:absolute; bottom:-10px; width:70px; height:27px; background:#1c1714; border-radius:20px 20px 8px 8px; border-bottom:8px solid #d9c29f; z-index:8}
+    .shoe.left{left:26px; transform:rotate(2deg)} .shoe.right{right:22px; transform:rotate(-2deg)}
+    .hero-copy{position:relative; z-index:2; min-width:0}
+    .mega{
+      font-size:clamp(86px, 17.5vw, 255px);
+      position:relative;
+      display:inline-block;
+      text-shadow: 0 1px 0 rgba(255,255,255,.25);
+    }
+    .mega::before{
+      content:"";
+      position:absolute;
+      inset:8% 4% 11% 3%;
+      opacity:.08;
+      background-image:linear-gradient(90deg, rgba(255,255,255,.8) 1px, transparent 1px), linear-gradient(rgba(255,255,255,.8) 1px, transparent 1px);
+      background-size:9px 9px;
+      mix-blend-mode:screen;
+      pointer-events:none;
+    }
+    .hero-year{
+      font-family:'VT323',monospace;
+      color:var(--coffee-2);
+      font-size:clamp(54px,7vw,90px);
+      letter-spacing:.06em;
+      text-align:center;
+      margin-top:-8px;
+    }
+    .hero-footer{
+      display:flex;
+      align-items:end;
+      justify-content:space-between;
+      gap:24px;
+      margin-top:46px;
+      border-top:1px solid var(--line);
+      padding-top:22px;
+    }
+    .hero-desc{max-width:590px; font-size:clamp(17px, 2.1vw, 24px); line-height:1.25; color:#47362b; margin:0}
+    .pill-row{display:flex; flex-wrap:wrap; gap:10px; justify-content:flex-end}
+    .pill,.btn{
+      border:1.6px solid var(--coffee);
+      border-radius:999px;
+      padding:12px 16px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      min-height:44px;
+      font-weight:800;
+      color:var(--coffee);
+      background:rgba(255,247,237,.28);
+      transition:.25s ease;
+    }
+    .pill{font-size:13px; text-transform:uppercase; letter-spacing:.03em}
+    .btn:hover,.pill:hover,.tab-btn.active{background:var(--coffee); color:var(--cream); transform:translateY(-2px); box-shadow:0 14px 30px rgba(120,52,25,.2)}
+    .btn.primary{background:var(--coffee); color:var(--cream)}
+    .btn.primary:hover{background:#552411}
+
+    /* ABOUT */
+    .about-grid{display:grid; grid-template-columns:.95fr 1.25fr; gap:56px; align-items:start}
+    .crt{
+      background:#d8c9b4;
+      border-radius:34px 34px 24px 24px;
+      padding:30px 30px 42px;
+      box-shadow:var(--shadow), inset 0 -12px 0 rgba(74,61,50,.15);
+      position:relative;
+      transform:rotate(-2deg);
+    }
+    .crt::after{
+      content:""; position:absolute; bottom:18px; right:46px;
+      width:58px; height:6px; background:#5d544b; border-radius:999px;
+      opacity:.45;
+    }
+    .screen{
+      aspect-ratio:1.1/1;
+      overflow:hidden;
+      border-radius:20px;
+      background:linear-gradient(135deg,#23372a,#0f1712);
+      border:14px solid #ede2cf;
+      box-shadow:inset 0 0 35px rgba(0,0,0,.5);
+      position:relative;
+    }
+    .screen::before{content:""; position:absolute; inset:0; background:repeating-linear-gradient(0deg, transparent 0 4px, rgba(255,255,255,.04) 5px); z-index:2; pointer-events:none}
+    .screen img{width:100%; height:100%; object-fit:cover; filter:saturate(.9) contrast(1.05)}
+    .contact-card{margin-top:34px; display:grid; gap:28px}
+    .label-title{font-family:'Bebas Neue'; font-size:42px; color:var(--coffee); line-height:.8; margin:0 0 12px}
+    .info-list{display:grid; gap:10px; color:#46352a; font-size:18px}
+    .info-list a{text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px}
+    .skills{display:flex; flex-wrap:wrap; gap:12px}
+    .skill{width:58px; height:58px; display:grid; place-items:center; border-radius:13px; background:#0d0c0a; color:var(--cream); font-weight:900; font-size:25px; letter-spacing:-.04em}
+    .about-content{border-left:1px solid var(--line); padding-left:42px}
+    .about-heading{font-family:'Bebas Neue'; color:var(--coffee); font-size:64px; line-height:.86; margin:0 0 24px}
+    .lead{font-size:clamp(26px, 3.6vw, 48px); line-height:.98; letter-spacing:-.055em; margin:0 0 30px; color:#22150d}
+    .about-text{font-size:20px; color:#4c3b30; line-height:1.45; max-width:690px}
+    .two-cols{display:grid; grid-template-columns:1fr 1fr; gap:22px; margin-top:34px}
+    .mini-panel{border-top:1px solid var(--line); padding-top:22px}
+    .mini-panel p{margin:8px 0 0; color:var(--muted); line-height:1.35}
+    .mini-panel strong{display:block; color:#1f150f; font-size:20px}
+
+    /* DIVIDER */
+    .divider{
+      min-height:54vh;
+      background:var(--coffee);
+      color:var(--cream);
+      display:grid;
+      place-items:center;
+      text-align:center;
+      position:relative;
+      overflow:hidden;
+      border-block:1px solid rgba(255,247,237,.15);
+    }
+    .divider::before{content:"✦"; position:absolute; top:8%; left:50%; transform:translateX(-50%); font-size:86px; color:var(--cream)}
+    .divider::after{content:""; position:absolute; left:12%; right:12%; bottom:14%; height:2px; background:rgba(255,247,237,.92)}
+    .divider h2{font-family:'Anton'; font-size:clamp(70px, 12vw, 160px); line-height:.9; letter-spacing:-.035em; margin:0; text-transform:uppercase}
+
+    /* PORTFOLIO */
+    .portfolio-head{display:flex; justify-content:space-between; align-items:end; gap:30px; margin-bottom:34px}
+    .portfolio-head h2{font-size:clamp(64px, 10vw, 130px); margin:0; color:var(--coffee)}
+    .portfolio-head p{max-width:440px; margin:0; color:#5f4d40; font-size:19px; line-height:1.35}
+    .tabs{
+      position:sticky; top:86px; z-index:80;
+      display:flex; gap:10px; overflow:auto;
+      padding:14px;
+      margin-bottom:40px;
+      border:1px solid var(--line);
+      border-radius:999px;
+      background:rgba(243,223,199,.82);
+      backdrop-filter: blur(18px);
+      box-shadow:0 14px 42px rgba(80,38,19,.08);
+    }
+    .tab-btn{white-space:nowrap; cursor:pointer; border:1.5px solid var(--coffee); border-radius:999px; padding:12px 18px; background:transparent; color:var(--coffee); font-weight:900; text-transform:uppercase; letter-spacing:.02em; transition:.25s ease}
+    .active-cover{
+      background:var(--coffee);
+      color:var(--cream);
+      border-radius:var(--radius);
+      min-height:240px;
+      display:grid;
+      grid-template-columns:1fr auto;
+      align-items:end;
+      gap:24px;
+      padding:34px;
+      margin-bottom:26px;
+      box-shadow:var(--shadow);
+      position:relative;
+      overflow:hidden;
+    }
+    .active-cover::before{content:"✦"; position:absolute; top:24px; left:50%; font-size:62px; opacity:.92}
+    .active-cover::after{content:""; position:absolute; left:34px; right:34px; bottom:24px; height:2px; background:rgba(255,247,237,.85)}
+    .active-cover h3{font-family:'Anton'; font-size:clamp(62px, 10vw, 132px); line-height:.85; letter-spacing:-.035em; margin:0; text-transform:uppercase; position:relative; z-index:1; padding-bottom:18px}
+    .active-cover span{font-family:'VT323'; font-size:56px; color:#f6d6b8; position:relative; z-index:1; padding-bottom:22px}
+    .project-grid{display:grid; grid-template-columns:repeat(12,1fr); gap:18px; min-height:520px}
+    .case-card{
+      grid-column: span 6;
+      background:rgba(255,247,237,.42);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      overflow:hidden;
+      box-shadow:0 16px 46px rgba(92,43,21,.08);
+      display:grid;
+      grid-template-columns: .9fr 1.2fr;
+      min-height:330px;
+      transition:.35s ease;
+    }
+    .case-card:hover{transform:translateY(-6px); box-shadow:var(--shadow)}
+    .case-info{padding:28px; display:flex; flex-direction:column; justify-content:space-between; min-width:0}
+    .case-info h3{font-family:'Bebas Neue'; font-size:48px; line-height:.86; color:var(--coffee); margin:0 0 12px}
+    .case-info p{font-size:18px; line-height:1.26; color:#4d3c30; margin:0}
+    .tag-line{display:flex; flex-wrap:wrap; gap:8px; margin-top:18px}
+    .tag{border:1.4px solid rgba(120,52,25,.34); border-radius:999px; padding:7px 10px; color:#5b321f; font-size:12px; font-weight:900; text-transform:uppercase; letter-spacing:.03em}
+    .case-media{padding:18px; display:grid; gap:12px; align-content:stretch; min-width:0}
+    .media-large,.media-small,.swatch{border-radius:22px; overflow:hidden; background:#1b1714; min-height:100px; position:relative}
+    .media-large img,.media-small img{width:100%; height:100%; object-fit:cover}
+    .media-large{min-height:192px}
+    .media-row{display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px}
+    .swatches{display:grid; grid-template-columns:repeat(3,1fr); gap:12px}
+    .swatch{min-height:76px; border:1px solid rgba(0,0,0,.06)}
+    .mock-logo{
+      height:100%; min-height:190px;
+      display:grid; place-items:center;
+      font-family:'Anton';
+      font-size:clamp(34px,5vw,74px);
+      letter-spacing:-.06em;
+      text-transform:uppercase;
+      text-align:center;
+      padding:18px;
+    }
+    .mock-logo small{font-family:'Space Grotesk'; font-size:14px; letter-spacing:.08em; display:block; margin-top:8px}
+    .post-mock{
+      min-height:192px;
+      border-radius:22px;
+      padding:18px;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+      overflow:hidden;
+      position:relative;
+    }
+    .post-mock h4{font-family:'Anton'; font-size:52px; margin:0; line-height:.85; letter-spacing:-.05em}
+    .post-mock p{font-size:16px; font-weight:700; margin:0; max-width:75%}
+    .post-mock::after{content:""; position:absolute; right:-24px; bottom:-28px; width:145px; height:145px; border-radius:50%; background:rgba(255,255,255,.22)}
+    .case-card.wide{grid-column:span 12; grid-template-columns:.72fr 1.28fr}
+    .case-card.tall{grid-column:span 4; grid-template-columns:1fr; min-height:520px}
+    .case-card.tall .case-media{min-height:290px; order:-1}
+    .case-card.hidden{display:none}
+
+    /* PROCESS */
+    .process{background:rgba(255,247,237,.34); border-block:1px solid var(--line)}
+    .process-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:14px; margin-top:36px}
+    .step{border:1px solid var(--line); border-radius:22px; padding:22px; background:rgba(243,223,199,.65); min-height:180px}
+    .step b{font-family:'VT323'; font-size:44px; color:var(--coffee)}
+    .step h3{font-size:19px; margin:10px 0 8px}.step p{margin:0; color:var(--muted); line-height:1.32}
+
+    /* CONTACT */
+    .contact{
+      padding:130px 0 70px;
+      background:var(--coffee);
+      color:var(--cream);
+      position:relative;
+      overflow:hidden;
+    }
+    .contact::before{content:"MATHEUS"; position:absolute; right:-4vw; bottom:-4vw; font-family:'Anton'; font-size:18vw; letter-spacing:-.08em; color:rgba(255,247,237,.06); line-height:1}
+    .contact-grid{display:grid; grid-template-columns:1.15fr .85fr; gap:46px; position:relative; z-index:1}
+    .contact h2{font-size:clamp(70px,11vw,150px); margin:0 0 22px; color:var(--cream)}
+    .contact p{font-size:21px; color:rgba(255,247,237,.77); line-height:1.35; max-width:620px}
+    .contact-actions{display:flex; flex-wrap:wrap; gap:12px; margin-top:28px}
+    .contact .btn{border-color:var(--cream); color:var(--cream)}
+    .contact .btn:hover{background:var(--cream); color:var(--coffee)}
+    .contact .btn.primary{background:var(--cream); color:var(--coffee)}
+    .footer{border-top:1px solid rgba(255,247,237,.2); margin-top:80px; padding-top:22px; color:rgba(255,247,237,.58); display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; font-size:13px; text-transform:uppercase; letter-spacing:.08em}
+
+    /* MODAL */
+    .modal{position:fixed; inset:0; z-index:300; display:none; place-items:center; padding:22px; background:rgba(23,14,9,.75); backdrop-filter:blur(16px)}
+    .modal.open{display:grid}
+    .modal-card{width:min(920px,100%); background:var(--cream-2); border:1px solid var(--line); border-radius:30px; padding:28px; box-shadow:0 40px 90px rgba(0,0,0,.35); position:relative}
+    .modal-close{position:absolute; top:18px; right:18px; border:1px solid var(--coffee); color:var(--coffee); background:transparent; border-radius:999px; width:42px; height:42px; cursor:pointer; font-weight:900}
+    .modal-body{display:grid; grid-template-columns:1fr 1fr; gap:26px; align-items:center}
+    .modal-body img{border-radius:22px; width:100%; aspect-ratio:4/3; object-fit:cover; background:#23170f}
+    .modal-body h3{font-family:'Bebas Neue'; font-size:62px; color:var(--coffee); line-height:.9; margin:0 0 14px}.modal-body p{font-size:19px; color:#4c3b30; line-height:1.4}
+
+    .reveal{opacity:0; transform:translateY(22px); transition:.7s ease}
+    .reveal.visible{opacity:1; transform:translateY(0)}
+
+    @media (max-width: 980px){
+      .nav{align-items:flex-start; border-radius:24px}.brand span{display:none}.nav-links{gap:3px}.nav-links a{font-size:11px; padding:8px 10px}
+      .hero-main{grid-template-columns:1fr}.hero-character{min-height:250px; order:2}.character-card{transform:scale(.76) rotate(-2deg); transform-origin:center bottom}.sleep-z{right:calc(50% - 132px); top:5px; font-size:54px}
+      .hero-footer{align-items:flex-start; flex-direction:column}.pill-row{justify-content:flex-start}
+      .about-grid,.contact-grid{grid-template-columns:1fr}.about-content{border-left:0; padding-left:0}.crt{max-width:520px}.two-cols{grid-template-columns:1fr}.portfolio-head{align-items:flex-start; flex-direction:column}.active-cover{grid-template-columns:1fr}.active-cover span{display:none}
+      .case-card,.case-card.wide,.case-card.tall{grid-column:span 12; grid-template-columns:1fr}.case-card.tall .case-media{order:0}.process-grid{grid-template-columns:1fr 1fr}.modal-body{grid-template-columns:1fr}
+    }
+    @media (max-width: 620px){
+      .wrap{width:min(100% - 28px, var(--max))}.section{padding:78px 0}.nav{position:absolute}.nav-links a[href="#processo"]{display:none}.name-top{text-align:left}.name-top::after{margin-left:0}.mega{font-size:27vw}.hero-year{text-align:left}.hero-character{display:none}.tabs{top:12px; border-radius:22px}.tab-btn{font-size:12px; padding:10px 12px}.active-cover{padding:24px; min-height:200px}.active-cover h3{font-size:56px}.project-grid{gap:14px}.case-info{padding:22px}.case-media{padding:14px}.case-info h3{font-size:42px}.process-grid{grid-template-columns:1fr}.footer{display:block}.skill{width:52px;height:52px}.contact h2{font-size:64px}.contact-actions{align-items:stretch; flex-direction:column}.btn{width:100%}
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#inicio" aria-label="Ir para início"><span class="brand-mark">M</span><span>Matheus Nascimento</span></a>
+    <nav class="nav-links" aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#processo">Processo</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-grid">
+        <div class="name-top reveal">Matheus Nascimento</div>
+        <div class="hero-main">
+          <div class="hero-character reveal" aria-hidden="true">
+            <div class="sleep-z">Z<br>Z<br>z</div>
+            <div class="character-card">
+              <div class="strap"></div>
+              <div class="head"><div class="hair"></div><div class="eye left"></div><div class="eye right"></div><div class="nose"></div><div class="mouth"></div></div>
+              <div class="neck"></div>
+              <div class="body"></div>
+              <div class="arm left"></div><div class="arm right"></div>
+              <div class="pants"><div class="leg left"></div><div class="leg right"></div></div>
+              <div class="shoe left"></div><div class="shoe right"></div>
+            </div>
+          </div>
+          <div class="hero-copy reveal">
+            <h1 class="display-title mega">Portfólio</h1>
+            <div class="hero-year">2026</div>
+          </div>
+        </div>
+
+        <div class="hero-footer reveal">
+          <p class="hero-desc">Design gráfico, social media, fotografia e audiovisual com direção estratégica para marcas, instituições e campanhas digitais.</p>
+          <div class="pill-row" aria-label="Áreas de produção">
+            <a class="pill" href="#portfolio" data-jump-tab="identidade">Identidade Visual</a>
+            <a class="pill" href="#portfolio" data-jump-tab="social">Social Media</a>
+            <a class="pill" href="#portfolio" data-jump-tab="foto">Fotografia</a>
+            <a class="pill" href="#portfolio" data-jump-tab="video">Vídeo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sobre">
+      <div class="wrap about-grid">
+        <aside class="reveal">
+          <div class="crt">
+            <div class="screen">
+              <img src="https://lh3.googleusercontent.com/d/1x7Oqc_QQg2y66-Vf1nv_8DvnCh0zW45w" alt="Foto de perfil de Matheus Nascimento">
+            </div>
+          </div>
+          <div class="contact-card">
+            <div>
+              <h3 class="label-title">Contato</h3>
+              <div class="info-list">
+                <a href="mailto:eumatheusmkt.pro@gmail.com">eumatheusmkt.pro@gmail.com</a>
+                <a href="https://www.instagram.com/matheus_nascimento321?igsh=MWM1dngzaXM1N280MA%3D%3D&utm_source=qr" target="_blank" rel="noreferrer">@matheus_nascimento321</a>
+                <a href="https://flickr.com/photos/197848363@N05" target="_blank" rel="noreferrer">Flickr / Fotografia</a>
+              </div>
+            </div>
+            <div>
+              <h3 class="label-title">Skills</h3>
+              <div class="skills" aria-label="Softwares principais">
+                <span class="skill">Ps</span><span class="skill">Ai</span><span class="skill">Id</span><span class="skill">Pr</span><span class="skill">Ae</span><span class="skill">Fg</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <article class="about-content reveal">
+          <span class="eyebrow">Sobre mim</span>
+          <h2 class="about-heading">Designer gráfico<br>e criador visual.</h2>
+          <p class="lead">Eu transformo ideias em peças visuais com estética forte, clareza e função.</p>
+          <div class="about-text">
+            <p>Sou estudante de Publicidade e Propaganda na FADMINAS e atuo com design gráfico, social media, fotografia e produção audiovisual. Minha experiência passa por campanhas institucionais, materiais educacionais, identidade visual, conteúdo para redes sociais, fotografia de eventos e projetos de comunicação para marcas e instituições.</p>
+            <p>Também tenho vivência com georreferenciamento, drone, topografia e AutoCAD, o que fortalece meu olhar técnico para composição, espaço e precisão visual.</p>
+          </div>
+
+          <div class="two-cols">
+            <div class="mini-panel">
+              <strong>Atuação atual</strong>
+              <p>Designer gráfico na USEB e social media/marketing no Colégio Admissão, com produção de posts, carrosséis, campanhas, stories e conteúdos institucionais.</p>
+            </div>
+            <div class="mini-panel">
+              <strong>Interesses</strong>
+              <p>Branding, social media, direção de arte, fotografia, vídeo, motion design, web design e campanhas com estratégia visual.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="divider" aria-hidden="true">
+      <h2>Identidade<br>Visual</h2>
+    </section>
+
+    <section class="section" id="portfolio">
+      <div class="wrap">
+        <div class="portfolio-head reveal">
+          <div>
+            <span class="eyebrow">Produções selecionadas</span>
+            <h2 class="title-condensed">Portfólio</h2>
+          </div>
+          <p>As abas abaixo dividem as principais frentes do meu trabalho. Cada área tem uma linguagem própria, mas todas seguem o mesmo objetivo: comunicar melhor e gerar percepção de valor.</p>
+        </div>
+
+        <div class="tabs reveal" role="tablist" aria-label="Filtrar projetos por área">
+          <button class="tab-btn active" type="button" data-tab="identidade">Identidade Visual</button>
+          <button class="tab-btn" type="button" data-tab="social">Social Media</button>
+          <button class="tab-btn" type="button" data-tab="foto">Fotografia</button>
+          <button class="tab-btn" type="button" data-tab="video">Vídeo</button>
+          <button class="tab-btn" type="button" data-tab="web">Web / Motion</button>
+          <button class="tab-btn" type="button" data-tab="all">Todos</button>
+        </div>
+
+        <div class="active-cover reveal">
+          <h3 id="activeTitle">Identidade<br>Visual</h3>
+          <span id="activeYear">01/05</span>
+        </div>
+
+        <div class="project-grid">
+          <!-- IDENTIDADE VISUAL -->
+          <article class="case-card wide reveal" data-cat="identidade" data-title="Domus Company" data-description="Loja Apple online com posicionamento premium. A construção visual trabalha confiança, tecnologia e desejo de compra para iPhones e MacBooks." data-image="">
+            <div class="case-info">
+              <div>
+                <h3>Domus<br>Company</h3>
+                <p>Identidade para loja Apple online, com linguagem premium, minimalista e comercial.</p>
+                <div class="tag-line"><span class="tag">Branding</span><span class="tag">Apple Store</span><span class="tag">Premium</span></div>
+              </div>
+              <button class="btn" type="button">Ver raciocínio</button>
+            </div>
+            <div class="case-media">
+              <div class="mock-logo" style="background:#111;color:#f7f1e8">DOMUS<small>iPhones com excelência</small></div>
+              <div class="swatches"><span class="swatch" style="background:#111"></span><span class="swatch" style="background:#f7f1e8"></span><span class="swatch" style="background:#b9a88e"></span></div>
+            </div>
+          </article>
+
+          <article class="case-card reveal" data-cat="identidade" data-title="Ser Mente" data-description="Marca para clínica de psicologia e neuropsicologia, com estética delicada, sofisticada e acolhedora." data-image="">
+            <div class="case-info">
+              <div>
+                <h3>Ser<br>Mente</h3>
+                <p>Identidade visual para psicologia/neuropsicologia: acolhimento, confiança e sofisticação.</p>
+                <div class="tag-line"><span class="tag">Clínica</span><span class="tag">Minimal</span><span class="tag">Saúde</span></div>
+              </div>
+              <button class="btn" type="button">Ver raciocínio</button>
+            </div>
+            <div class="case-media">
+              <div class="mock-logo" style="background:#8d957e;color:#fff7ed">Ser<br>Mente<small>psicologia</small></div>
+              <div class="swatches"><span class="swatch" style="background:#8d957e"></span><span class="swatch" style="background:#e3d6c5"></span><span class="swatch" style="background:#ffffff"></span></div>
+            </div>
+          </article>
+
+          <article class="case-card reveal" data-cat="identidade" data-title="Time Rush" data-description="Marca com conceito de urgência, tempo em movimento e entrega eficiente. Identidade com contraste forte, laranja, preto e branco." data-image="">
+            <div class="case-info">
+              <div>
+                <h3>Time<br>Rush</h3>
+                <p>Marca de soluções ágeis com conceito de tempo, movimento e urgência.</p>
+                <div class="tag-line"><span class="tag">Logo</span><span class="tag">Pitch</span><span class="tag">Manual</span></div>
+              </div>
+              <button class="btn" type="button">Ver raciocínio</button>
+            </div>
+            <div class="case-media">
+              <div class="mock-logo" style="background:#0e0d0c;color:#ff7a00">TIME<br>RUSH<small>tempo em movimento</small></div>
+              <div class="swatches"><span class="swatch" style="background:#ff7a00"></span><span class="swatch" style="background:#0e0d0c"></span><span class="swatch" style="background:#fff7ed"></span></div>
+            </div>
+          </article>
+
+          <article class="case-card reveal" data-cat="identidade" data-title="GCC Pay" data-description="Identidade para meios de pagamento com foco em empresários, MEIs e soluções financeiras simples." data-image="">
+            <div class="case-info">
+              <div>
+                <h3>GCC<br>Pay</h3>
+                <p>Marca para meios de pagamento, Pix, cartão, consultoria e fluxo de recebíveis.</p>
+                <div class="tag-line"><span class="tag">Fintech</span><span class="tag">Pagamento</span><span class="tag">B2B</span></div>
+              </div>
+              <button class="btn" type="button">Ver raciocínio</button>
+            </div>
+            <div class="case-media">
+              <div class="mock-logo" style="background:#ffd01f;color:#111">GCC<br>PAY<small>negócios que recebem melhor</small></div>
+              <div class="swatches"><span class="swatch" style="background:#ffd01f"></span><span class="swatch" style="background:#111"></span><span class="swatch" style="background:#fff"></span></div>
+            </div>
+          </article>
+
+          <!-- SOCIAL MEDIA -->
+          <article class="case-card wide reveal" data-cat="social" data-title="Educação Adventista / Resende" data-description="Campanha de abertura e captação para o Colégio Adventista de Resende, seguindo a identidade azul, amarelo e branco da Educação Adventista." data-image="">
+            <div class="case-info">
+              <div>
+                <h3>Colégio<br>Adventista</h3>
+                <p>Criativos educacionais para abertura, transferência acadêmica e captação de matrículas.</p>
+                <div class="tag-line"><span class="tag">Campanha</span><span class="tag">Carrossel</span><span class="tag">Educação</span></div>
+              </div>
+              <button class="btn" type="button">Ver raciocínio</button>
+            </div>
+            <div class="case-media">
+              <div class="post-mock" style="background:linear-gradient(135deg,#0a66c2,#1aa7d9);color:#fff">
+                <h4>Você é<br>a peça-chave</h4>
+                <p>Comunicação acolhedora, institucional e direta para famílias.</p>
+              </div>
+              <div class="swatches"><span class="swatch" style="background:#005eb8"></span><span class="swatch" style="background:#ffc400"></span><span class="swatch" style="background:#ffffff"></span></div>
+            </div>
+          </article>
+
+          <article class="case-card reveal" data-cat="social" data-title="USEB / NET.USEB" data-description="Avisos institucionais, comunicados, datas especiais e peças internas com padronização visual." data-image="">
+            <div class="case-info">
+              <div>
+                <h3>USEB<br>NET</h3>
+                <p>Peças institucionais, comunicados oficiais, cards e materiais para comunicação interna.</p>
+                <div class="tag-line"><span class="tag">Institucional</span><span class="tag">Comunicados</span></div>
+              </div>
+              <button class="btn" type="button">Ver raciocínio</button>
+            </div>
+            <div class="case-media">
+              <div class="post-mock" style="background:linear-gradient(135deg,#0d3a78,#12224f);color:#fff">
+                <h4>Comunicado</h4><p>Clareza, hierarquia e leitura rápida.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card reveal" data-cat="social" data-title="Domus Company / Social" data-description="Posts comerciais para loja Apple com foco em desejo, urgência, prova social e produto." data-image="">
+            <div class="case-info">
+              <div>
+                <h3>Domus<br>Social</h3>
+                <p>Conteúdos para venda, datas comemorativas, carrosséis e posts de produto.</p>
+                <div class="tag-line"><span class="tag">Venda</span><span class="tag">Instagram</span></div>
+              </div>
+              <button class="btn" type="button">Ver raciocínio</button>
+            </div>
+            <div class="case-media">
+              <div class="post-mock" style="background:linear-gradient(135deg,#111,#3c352f);color:#fff7ed">
+                <h4>iPhone<br>com excelência</h4><p>Produto, confiança e acabamento premium.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- FOTOGRAFIA -->
+          <article class="case-card tall reveal" data-cat="foto" data-title="Retratos / Direção de Arte" data-description="Ensaios e retratos com olhar editorial, luz dramática e composição pensada para presença digital." data-image="https://lh3.googleusercontent.com/d/1o_rr23mugrQf64xYRsLC8q_nC-ReizTL">
+            <div class="case-media"><div class="media-large"><img src="https://lh3.googleusercontent.com/d/1o_rr23mugrQf64xYRsLC8q_nC-ReizTL" alt="Retrato editorial"></div></div>
+            <div class="case-info">
+              <div>
+                <h3>Retratos</h3>
+                <p>Fotografia com direção visual, contraste, cor e narrativa.</p>
+                <div class="tag-line"><span class="tag">Portrait</span><span class="tag">Editorial</span></div>
+              </div>
+              <button class="btn" type="button">Ver imagem</button>
+            </div>
+          </article>
+
+          <article class="case-card tall reveal" data-cat="foto" data-title="Eventos / FADMINAS" data-description="Cobertura fotográfica com foco em emoção, ambiente, detalhes e narrativa de momentos reais." data-image="https://lh3.googleusercontent.com/d/16ZxvheO_UrTMeDmGzR_ILVaY-P29NKyR">
+            <div class="case-media"><div class="media-large"><img src="https://lh3.googleusercontent.com/d/16ZxvheO_UrTMeDmGzR_ILVaY-P29NKyR" alt="Fotografia de evento"></div></div>
+            <div class="case-info">
+              <div>
+                <h3>Eventos</h3>
+                <p>Cobertura de igreja, escola, bastidores e momentos institucionais.</p>
+                <div class="tag-line"><span class="tag">Evento</span><span class="tag">Storytelling</span></div>
+              </div>
+              <button class="btn" type="button">Ver imagem</button>
+            </div>
+          </article>
+
+          <article class="case-card tall reveal" data-cat="foto" data-title="Brutalist Portraits" data-description="Trabalho visual de retratos com estética urbana, composição forte e atmosfera contemporânea." data-image="https://lh3.googleusercontent.com/d/1Z0IO3hrwoSoyUOVBr8uFhpKUHRRUPNyx">
+            <div class="case-media"><div class="media-large"><img src="https://lh3.googleusercontent.com/d/1Z0IO3hrwoSoyUOVBr8uFhpKUHRRUPNyx" alt="Brutalist portraits"></div></div>
+            <div class="case-info">
+              <div>
+                <h3>Brutalist<br>Portraits</h3>
+                <p>Retratos com estética marcante e presença visual.</p>
+                <div class="tag-line"><span class="tag">Foto</span><span class="tag">Urbano</span></div>
+              </div>
+              <button class="btn" type="button">Ver imagem</button>
+            </div>
+          </article>
+
+          <!-- VIDEO -->
+          <article class="case-card wide reveal" data-cat="video" data-title="Pilates / Vídeo Publicitário" data-description="Roteiro e direção para vídeo publicitário vertical com CTA para aula experimental, fluidez de cortes e comunicação de benefício." data-image="">
+            <div class="case-info">
+              <div>
+                <h3>Pilates<br>Ad</h3>
+                <p>Vídeo publicitário 9:16 para professora de pilates com CTA, narrativa e foco em bem-estar.</p>
+                <div class="tag-line"><span class="tag">Reels</span><span class="tag">Roteiro</span><span class="tag">CTA</span></div>
+              </div>
+              <button class="btn" type="button">Ver raciocínio</button>
+            </div>
+            <div class="case-media">
+              <div class="post-mock" style="background:linear-gradient(135deg,#e7d6be,#9f8163);color:#2a1c12">
+                <h4>Movimento<br>que cuida</h4><p>Aula experimental • agende pelo Instagram</p>
+              </div>
+              <div class="media-row"><span class="swatch" style="background:#e7d6be"></span><span class="swatch" style="background:#9f8163"></span><span class="swatch" style="background:#2a1c12"></span></div>
+            </div>
+          </article>
+
+          <article class="case-card reveal" data-cat="video" data-title="Motion Lab" data-description="Produção audiovisual e motion design com foco em ritmo, cortes, som e composição visual." data-image="https://lh3.googleusercontent.com/d/1HfWCqSoOljhoVjNgrviYUymnLLr80Gns">
+            <div class="case-info">
+              <div>
+                <h3>Motion<br>Lab</h3>
+                <p>Direção de movimento, edição, som, ritmo visual e narrativa curta.</p>
+                <div class="tag-line"><span class="tag">Premiere</span><span class="tag">After Effects</span></div>
+              </div>
+              <button class="btn" type="button">Ver imagem</button>
+            </div>
+            <div class="case-media"><div class="media-large"><img src="https://lh3.googleusercontent.com/d/1HfWCqSoOljhoVjNgrviYUymnLLr80Gns" alt="Projeto audiovisual"></div></div>
+          </article>
+
+          <article class="case-card reveal" data-cat="video web" data-title="DayleBugle / Motion" data-description="Projeto acadêmico de motion design para o jornal do internato FADMINAS, com roteiro, storyboard e animação da marca." data-image="">
+            <div class="case-info">
+              <div>
+                <h3>Dayle<br>Bugle</h3>
+                <p>Motion design, roteiro, storyboard e animação de letras formando o nome do projeto.</p>
+                <div class="tag-line"><span class="tag">Motion</span><span class="tag">FADMINAS</span></div>
+              </div>
+              <button class="btn" type="button">Ver raciocínio</button>
+            </div>
+            <div class="case-media"><div class="mock-logo" style="background:#161616;color:#f3dfc7">DAYLE<br>BUGLE<small>motion identity</small></div></div>
+          </article>
+
+          <!-- WEB / MOTION -->
+          <article class="case-card wide reveal" data-cat="web" data-title="Portfolio HTML" data-description="Interface de portfólio em HTML/CSS/JS com estética editorial retrô, abas por área, cards de cases e estrutura responsiva." data-image="">
+            <div class="case-info">
+              <div>
+                <h3>Portfolio<br>HTML</h3>
+                <p>Site responsivo com abas por área de produção, capa visual forte e linguagem autoral.</p>
+                <div class="tag-line"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+              </div>
+              <button class="btn" type="button">Ver raciocínio</button>
+            </div>
+            <div class="case-media"><div class="mock-logo" style="background:#783419;color:#f3dfc7">WEB<br>PORTFOLIO<small>creative tabs</small></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process section" id="processo">
+      <div class="wrap reveal">
+        <span class="eyebrow">Como eu penso o visual</span>
+        <h2 class="title-condensed" style="font-size:clamp(58px,9vw,118px); color:var(--coffee); margin:12px 0 0">Processo Criativo</h2>
+        <div class="process-grid">
+          <div class="step"><b>01</b><h3>Coletar</h3><p>Referências, briefing, contexto da marca e objetivo da peça.</p></div>
+          <div class="step"><b>02</b><h3>Refinar</h3><p>Organizar a ideia, definir mensagem principal e hierarquia visual.</p></div>
+          <div class="step"><b>03</b><h3>Imaginar</h3><p>Explorar caminhos criativos, estética, composição, texto e ritmo.</p></div>
+          <div class="step"><b>04</b><h3>Adaptar</h3><p>Ajustar o conceito ao canal: feed, story, vídeo, apresentação ou site.</p></div>
+          <div class="step"><b>05</b><h3>Realizar</h3><p>Produzir, revisar, finalizar e entregar com padrão profissional.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="wrap contact-grid">
+        <div>
+          <span class="eyebrow" style="color:#f6d6b8">Vamos criar algo?</span>
+          <h2 class="title-condensed">Get in<br>Touch</h2>
+          <p>Disponível para projetos de identidade visual, social media, fotografia, vídeo, apresentações, campanhas e materiais institucionais.</p>
+          <div class="contact-actions">
+            <a class="btn primary" href="mailto:eumatheusmkt.pro@gmail.com">Enviar e-mail</a>
+            <a class="btn" href="https://www.instagram.com/matheus_nascimento321?igsh=MWM1dngzaXM1N280MA%3D%3D&utm_source=qr" target="_blank" rel="noreferrer">Instagram</a>
+            <a class="btn" href="https://drive.google.com/drive/folders/1WM2X2wLme7KH6MJA4oG26g47DgK5kpw5?usp=sharing" target="_blank" rel="noreferrer">Ver acervo</a>
+          </div>
+        </div>
+        <div class="mini-panel" style="border-color:rgba(255,247,237,.28); padding-top:0">
+          <strong style="color:var(--cream); font-size:26px">Matheus Nascimento</strong>
+          <p style="color:rgba(255,247,237,.72)">Designer gráfico • Social media • Fotógrafo • Audiovisual</p>
+          <p style="color:rgba(255,247,237,.72)">Lavras–MG / Brasil</p>
+        </div>
+      </div>
+      <div class="wrap footer">
+        <span>© 2026 — Matheus Nascimento</span>
+        <span>Portfólio HTML responsivo</span>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="caseModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Fechar">×</button>
+      <div class="modal-body">
+        <div id="modalImageWrap"><img id="modalImage" alt="Preview do projeto"></div>
+        <div>
+          <span class="eyebrow">Detalhes do projeto</span>
+          <h3 id="modalTitle">Projeto</h3>
+          <p id="modalDescription">Descrição do projeto.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tabButtons = [...document.querySelectorAll('.tab-btn')];
+    const cards = [...document.querySelectorAll('.case-card')];
+    const activeTitle = document.getElementById('activeTitle');
+    const activeYear = document.getElementById('activeYear');
+    const titles = {
+      identidade: ['Identidade<br>Visual','01/05'],
+      social: ['Social<br>Media','02/05'],
+      foto: ['Fotografia','03/05'],
+      video: ['Vídeo','04/05'],
+      web: ['Web /<br>Motion','05/05'],
+      all: ['Todos os<br>Projetos','ALL']
+    };
+
+    function setTab(tab){
+      tabButtons.forEach(btn => btn.classList.toggle('active', btn.dataset.tab === tab));
+      cards.forEach(card => {
+        const cats = card.dataset.cat.split(' ');
+        const show = tab === 'all' || cats.includes(tab);
+        card.classList.toggle('hidden', !show);
+      });
+      activeTitle.innerHTML = titles[tab][0];
+      activeYear.textContent = titles[tab][1];
+    }
+    tabButtons.forEach(btn => btn.addEventListener('click', () => setTab(btn.dataset.tab)));
+    document.querySelectorAll('[data-jump-tab]').forEach(link => {
+      link.addEventListener('click', () => setTimeout(() => setTab(link.dataset.jumpTab), 240));
+    });
+
+    const modal = document.getElementById('caseModal');
+    const modalClose = document.getElementById('modalClose');
+    const modalImage = document.getElementById('modalImage');
+    const modalImageWrap = document.getElementById('modalImageWrap');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDescription = document.getElementById('modalDescription');
+
+    cards.forEach(card => {
+      card.addEventListener('click', (e) => {
+        if(e.target.closest('a')) return;
+        modalTitle.textContent = card.dataset.title || 'Projeto';
+        modalDescription.textContent = card.dataset.description || 'Projeto selecionado do portfólio.';
+        const img = card.dataset.image;
+        if(img){
+          modalImage.src = img;
+          modalImageWrap.style.display = 'block';
+        }else{
+          modalImage.src = '';
+          modalImageWrap.style.display = 'none';
+        }
+        modal.classList.add('open');
+        modal.setAttribute('aria-hidden','false');
+      });
+    });
+    function closeModal(){modal.classList.remove('open'); modal.setAttribute('aria-hidden','true')}
+    modalClose.addEventListener('click', closeModal);
+    modal.addEventListener('click', e => { if(e.target === modal) closeModal(); });
+    document.addEventListener('keydown', e => { if(e.key === 'Escape') closeModal(); });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, {threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
